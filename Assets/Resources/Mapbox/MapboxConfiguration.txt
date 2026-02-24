@@ -1,1 +1,1 @@
-{"AccessToken":"pk.eyJ1Ijoic2FuYTA4MjgiLCJhIjoiY21rajdwYnJ0MTNtZzNkcHY5amVrazFwayJ9.0o559-eQ7z6BgWSP6grVqA","MemoryCacheSize":500,"FileCacheSize":25000,"DefaultTimeout":30,"AutoRefreshCache":false}
+# Mapbox token removed for security
